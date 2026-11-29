@@ -1,4 +1,4 @@
-# BCXY 电竞俱乐部
+# BCXY 电竞俱乐部 1.0.0
 
 二次元风格电竞代练接单俱乐部系统 · PHP + MySQL（单入口架构）
 版权所有 © 比次星耀科技工作室 [www.bicixy.com](https://www.bicixy.com)
@@ -329,3 +329,9 @@ location ~* ^/uploads/.*\.(php|php5|phtml)$ {
 版权所有 © 比次星耀科技工作室 · www.bicixy.com
 未经授权不得去除或修改版权信息。
 
+## 漏洞报告
+如发现有漏洞，请联系我们
+QQ:3895491868
+Email:admin@bicixy.com
+Wechat:esonhu2026
+官网：www.bicixy.com
