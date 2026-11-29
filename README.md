@@ -2,7 +2,8 @@
 
 二次元风格电竞代练接单俱乐部系统 · PHP + MySQL（单入口架构）
 版权所有 © 比次星耀科技工作室 [www.bicixy.com](https://www.bicixy.com)
-
+演示站点 [club.demo.228816.xyz](https://club.demo.228816.xyz)
+授权购买站点 [club.buy.228816.xyz](https://club.buy.228816.xyz)
 ---
 
 ## 零、目录结构与部署（public 运行目录）
@@ -333,5 +334,4 @@ location ~* ^/uploads/.*\.(php|php5|phtml)$ {
 如发现有漏洞，请联系我们
 QQ:3895491868
 Email:admin@bicixy.com
-Wechat:esonhu2026
 官网：www.bicixy.com
